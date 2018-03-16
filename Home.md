@@ -1,6 +1,7 @@
 # Intro
 
 Algorithme choisi : dicothomie
+
 Bibliothèque javascript : https://mauriciopoppe.github.io/function-plot/
 
 # Fonctionnement
