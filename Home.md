@@ -15,9 +15,9 @@ Bibliothèque javascript : https://mauriciopoppe.github.io/function-plot/
 * Afficher les résultats avec la marge d'erreur (Pas sûr de savoir ce que le prof voulait)
 * Définir un lambda pour savoir quand s'arrêter
 * Faire l'interface HTML
-* * bouton pour définir quelle fonction utilisé (Sur les deux données)
-* * Bouton pour trouver le prochain résultat intermédiaires
-* * Afficher le résultat intermédiaires dans une liste ou juste le dernier, voir ce qui est le mieux
-* * Afficher le résultat calculer à la main / mathematica pour avoir la marge d'erreur
-* * le graph et les points
-* * Texte de présentation et intro
+  * bouton pour définir quelle fonction utilisé (Sur les deux données)
+  * Bouton pour trouver le prochain résultat intermédiaires
+  * Afficher le résultat intermédiaires dans une liste ou juste le dernier, voir ce qui est le mieux
+  * Afficher le résultat calculer à la main / mathematica pour avoir la marge d'erreur
+  * le graph et les points
+  * Texte de présentation et intro
